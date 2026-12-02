@@ -1,0 +1,48 @@
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.exe
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.dll.config
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.deps.json
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.runtimeconfig.json
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.dll
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.pdb
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\bin\Debug\net10.0-windows\Npgsql.dll
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.csproj.AssemblyReference.cache
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.Form1.resources
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.csproj.GenerateResource.cache
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.AssemblyInfoInputs.cache
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.AssemblyInfo.cs
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajja.DA0F272C.Up2Date
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.dll
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\refint\jajjajjaialed.dll
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.pdb
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.genruntimeconfig.cache
+C:\Users\Alumno\Documents\POO Ailed Meza\jajjajjaialed\obj\Debug\net10.0-windows\ref\jajjajjaialed.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.csproj.AssemblyReference.cache
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.AgregarUsuarios.resources
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.Form1.resources
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.csproj.GenerateResource.cache
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.AssemblyInfoInputs.cache
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.AssemblyInfo.cs
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.csproj.CoreCompileInputs.cache
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\refint\jajjajjaialed.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.pdb
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.exe
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.dll.config
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.deps.json
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.runtimeconfig.json
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\jajjajjaialed.pdb
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\bin\Debug\net10.0-windows\Npgsql.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajja.DA0F272C.Up2Date
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.genruntimeconfig.cache
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\ref\jajjajjaialed.dll
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.EliminarUsuario.resources
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.ModificarUsuario.resources
+C:\Users\TPO\source\repos\ailed\jajjajjaialed\obj\Debug\net10.0-windows\jajjajjaialed.Properties.Resources.resources
